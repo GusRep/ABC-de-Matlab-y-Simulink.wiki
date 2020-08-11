@@ -1,11 +1,14 @@
                                             
 ## Repositorio de libro: ABC de Matlab y Simulink para Ciencias Aplicadas e Ingeniería 
+
+Descarga todos los ejemplos desde [aquí](https://github.com/GusRep/ABC-de-Matlab-y-Simulink) 
+
+![](https://github.com/GusRep/ABC-de-Matlab-y-Simulink/blob/master/image002.gif)
+
 Este libro esta pensado para complementar los cursos formativos en ciencias, donde se encuentren involucrados cálculos matemáticos y su visualización gráfica. El libro fue estructurado como guía de referencia rápida, para aquellas personas que se dediquen a llevar el conocimiento científico hacia una gran variedad de usos prácticos. Personas con fuertes bases en ciencias y matemática,  que aplican estos principios en formas innovadoras a problemas prácticos de la industria. Las herramientas de simulación por computadora, permiten la generación rápida de cálculos y gráficos, ofreciendo una manera práctica para la activación de ideas, a partir de conocimientos previos.
 Aristóteles decía en su Poética, que aprender es "naturalmente divertido". Actualmente, la simulación por computadora es accesible y produce mucho entusiasmo en mentes curiosas, ya que les permite analizar, verificar o replantear conceptos e ideas, realizando un aprendizaje significativo.
 
 Los recursos que ofrece el software Matlab, es un entorno de computación y desarrollo de aplicaciones totalmente integrado, (análisis numérico, cálculo matricial, modelización, procesamiento de señal, etc.), donde los problemas y sus soluciones son expresados del mismo modo en que se escribirían tradicionalmente, sin necesidad de hacer un curso de programación. Los Toolboxes, y el entorno gráfico Simulink, proporcionan un medio para resolver problemas de mayor complejidad, invirtiendo poco tiempo. Extienden el número de funciones incorporadas en el programa principal, de forma coherente. Integran además los requisitos claves de un sistema de computación técnico: cálculo numérico, gráficos y herramientas para aplicaciones específicas.
-
-![](https://github.com/GusRep/ABC-de-Matlab-y-Simulink/blob/master/image002.gif)
 
 ## Otros recursos:
 ### Web de MathWorks indexando el libro
