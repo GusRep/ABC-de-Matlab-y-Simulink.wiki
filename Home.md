@@ -14,6 +14,8 @@ https://fr.mathworks.com/academia/books/abc-de-matlab-y-simulink-para-ciencias-a
 https://payhip.com/b/CxNG
 ### Webinars relacionados
 https://matlablatino.blogspot.com/
+### Facebook page
+https://www.facebook.com/MatlabLatino-96457740179/
 
 ## Portada
 ![](https://github.com/GusRep/ABC-de-Matlab-y-Simulink/blob/master/image005.jpg)
@@ -222,7 +224,7 @@ La motivación que impulsó el presente trabajo, surge en gran medida de mi expe
 
 En segunda instancia, como docente, siempre procuré replicar lo más fielmente posible y sin resignar mi estilo personal, las acciones y metodologías que me habían resultado mas efectivas y amenas cuando yo las recibía. Pese a ello, fueron las manifestaciones recibidas de mis alumnos, estudiantes de la Licenciatura en Ciencias Aplicadas, lo que terminó por decidirme a embarcarme en la aventura de escribir un texto. El hecho de conducir la última materia de su carrera, me permitió conocer sus dificultades para incorporar el manejo de esta herramienta en su actividad como tesistas de grado, y posteriormente en su actividad profesional como educadores e investigadores. Puedo resumir el problema que tenían, diciendo que la experticia de mis estudiantes en campos como matemáticas, física y química, se veía opacada por el manejo rudimentario de las herramientas de cálculo y simulación por computadora. Sus limitaciones venían por el lado “informático” y no por falta de creatividad, astucia o conocimiento específico.
 
-Respecto a la obra, me gustaría decir que he sabido desarrollar con la herramienta todos los temas comúnmente utilizados, de manera sencilla y práctica, pero siendo la primera vez que escribo un texto de esta envergadura, soy consciente de que los lectores encontrarán puntos oscuros en el mismo. Para posibilitar el esclarecimiento de dichos puntos, les dejo mi webpage  http://www.electron.frba.utn.edu.ar/~ggil  en dónde sus críticas, siempre serán bien recibidas.
+Respecto a la obra, me gustaría decir que he sabido desarrollar con la herramienta todos los temas comúnmente utilizados, de manera sencilla y práctica, pero siendo la primera vez que escribo un texto de esta envergadura, soy consciente de que los lectores encontrarán puntos oscuros en el mismo. Para posibilitar el esclarecimiento de dichos puntos, les dejo mi webpage  https://www.facebook.com/MatlabLatino-96457740179/  en dónde sus críticas, siempre serán bien recibidas.
 
 Quiero agradecer a los docentes de la Universidad Tecnológica Nacional, que continúan brindándome desinteresadamente una mano cada vez que se lo solicito, y a mi amigo Walter, que me ha iniciado en el mundo de la investigación y la docencia universitaria. Para terminar, advierto que he incluido una serie de frases, con las cuales simpatizo, y que considero pueden resultar de interés para reflexionar. Lo saludo atentamente.
 
